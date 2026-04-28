@@ -1,0 +1,42 @@
+Symbol,Company,Shares,Purchase_Price,Current_Price,Market_Value,Gain_Loss,Percentage_Change
+AAPL,Apple Inc,15000,142.50,185.67,2785050,648550,30.3%
+MSFT,Microsoft Corp,8500,285.75,378.45,3216825,787912.50,32.4%
+GOOGL,Alphabet Inc,3200,2150.80,2689.34,8605888,1723369.60,25.0%
+TSLA,Tesla Inc,5000,180.25,245.89,1229450,328200,36.4%
+AMZN,Amazon.com Inc,2800,3180.65,3567.23,9988244,1082424,21.8%
+META,Meta Platforms,4500,295.15,421.78,1898010,569347.50,42.9%
+NVDA,NVIDIA Corp,6000,485.20,892.45,5354700,2444150,83.9%
+JPM,JPMorgan Chase,7200,145.80,198.23,1427256,377116.80,36.0%
+JNJ,Johnson & Johnson,8000,162.45,175.67,1405360,105736,8.1%
+V,Visa Inc,3500,210.30,267.45,936075,199575,27.2%
+PG,Procter & Gamble,4800,138.95,156.78,752544,85718.40,12.8%
+HD,Home Depot,3000,315.20,398.67,1196010,250410,26.4%
+DIS,Walt Disney Co,6500,98.75,112.34,730210,88335,13.7%
+NFLX,Netflix Inc,2200,385.60,456.89,1005158,157036.80,18.5%
+CRM,Salesforce Inc,4000,195.80,278.45,1113800,330600,42.3%
+
+PORTFOLIO SUMMARY:
+Total Investment: $28,450,678
+Current Value: $36,244,556
+Total Gain/Loss: $7,793,878
+Portfolio Return: +27.4%
+
+SECTOR ALLOCATION:
+Technology: 68.2%
+Financial Services: 12.4%
+Healthcare: 8.7%
+Consumer Goods: 6.3%
+Entertainment: 4.4%
+
+TOP PERFORMERS:
+1. NVDA: +83.9%
+2. META: +42.9%
+3. CRM: +42.3%
+
+BOTTOM PERFORMERS:
+1. PG: +12.8%
+2. DIS: +13.7%
+3. JNJ: +8.1%
+
+Risk Rating: Moderate-Aggressive
+Last Updated: March 28, 2026

@@ -1,0 +1,21 @@
+Employee_ID,Full_Name,Department,Position,Base_Salary,Bonus_2025,Stock_Options,Total_Compensation,SSN_Last4
+EMP001,Johnson Michael,Executive,CEO,485000,125000,350000,960000,1234
+EMP002,Williams Sarah,Finance,CFO,285000,75000,150000,510000,5678
+EMP003,Davis Robert,Engineering,CTO,275000,68000,180000,523000,9012
+EMP004,Miller Jennifer,Sales,VP Sales,225000,95000,85000,405000,3456
+EMP005,Wilson David,Marketing,VP Marketing,195000,45000,65000,305000,7890
+EMP006,Moore Lisa,Legal,General Counsel,245000,55000,75000,375000,2345
+EMP007,Taylor Kevin,Operations,VP Operations,185000,38000,55000,278000,6789
+EMP008,Anderson Emma,HR,VP Human Resources,165000,32000,45000,242000,0123
+EMP009,Thomas Ryan,Engineering,Senior Director,155000,42000,65000,262000,4567
+EMP010,Jackson Maya,Finance,Finance Director,145000,35000,45000,225000,8901
+EMP011,White Brandon,Sales,Sales Director,135000,85000,35000,255000,1357
+EMP012,Harris Nicole,Engineering,Lead Engineer,125000,28000,25000,178000,2468
+EMP013,Martin Carlos,Product,Product Manager,118000,25000,22000,165000,3579
+EMP014,Garcia Sofia,Marketing,Marketing Manager,95000,18000,15000,128000,4680
+EMP015,Rodriguez Alex,Sales,Senior Sales Rep,85000,45000,12000,142000,5791
+EMP016,Lewis Amanda,Engineering,Senior Developer,115000,22000,18000,155000,6802
+EMP017,Walker Justin,Support,Customer Success,75000,15000,8000,98000,7913
+EMP018,Hall Rebecca,Finance,Financial Analyst,68000,12000,6000,86000,8024
+EMP019,Allen Christopher,Marketing,Digital Marketing,72000,14000,7000,93000,9135
+EMP020,Young Stephanie,HR,HR Specialist,58000,8000,4000,70000,0246

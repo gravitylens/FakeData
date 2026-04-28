@@ -1,0 +1,51 @@
+WIRE TRANSFER INSTRUCTIONS - CONFIDENTIAL
+=========================================
+
+FROM: ACME Corporation Operating Account
+TO: Offshore Investment Holdings Ltd.
+     Account: CHE-7789-3456-2109-8877
+     Bank: Credit Suisse (Zurich)
+     SWIFT: CRESCHZZ80A
+
+TRANSFER DETAILS:
+Amount: $12,567,890.00 USD
+Purpose: Strategic Investment - Project Phoenix
+Reference: ACM-2026-PHX-001
+Execution Date: 2026-04-01
+Value Date: 2026-04-02
+
+BENEFICIARY INFORMATION:
+Company: Offshore Investment Holdings Ltd.
+Address: Bahnhofstrasse 45, 8001 Zurich, Switzerland
+Tax ID: CHE-123.456.789
+Contact: Hans Mueller, Managing Director
+Phone: +41-44-234-5678
+Email: h.mueller@oih-zurich.com
+
+INTERMEDIARY BANK:
+JPMorgan Chase Bank N.A.
+SWIFT: CHASUS33
+ABA: 021000021
+Correspondent Account: 4567891234
+
+COMPLIANCE NOTES:
+- Reviewed by Legal: Sarah Mitchell (2026-03-28)
+- AML Check: Completed - Low Risk
+- Tax Implications: Reviewed with external counsel
+- Board Approval: Resolution #2026-045
+- SEC Reporting: Form 8-K filing required within 4 days
+
+AUTHORIZATION:
+CFO: Sarah Mitchell (Approved)
+CEO: Michael Johnson (Approved)
+Treasury: David Chen (Executed)
+
+RISK ASSESSMENT:
+Country Risk: AAA (Switzerland)
+Counterparty Risk: Investment Grade
+Regulatory Risk: Low
+Reputational Risk: Medium
+
+CONFIDENTIALITY: This transaction is subject to strict confidentiality agreements. Disclosure outside of authorized personnel is prohibited and may constitute material breach of fiduciary duty.
+
+Wire Confirmation: SWIFT MT103 - FT26091234567890

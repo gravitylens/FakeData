@@ -1,0 +1,53 @@
+UNITED STATES CORPORATION INCOME TAX RETURN
+Form 1120 - Tax Year 2025
+==========================================
+
+ACME CORPORATION
+EIN: 12-3456789
+Business Code: 541511
+
+INCOME:
+Gross receipts or sales: $189,567,834
+Returns and allowances: $2,345,678
+Cost of goods sold: $67,894,532
+Gross profit: $119,327,624
+Dividends: $1,234,567
+Interest: $876,543
+Gross rents: $456,789
+Other income: $2,345,678
+Total income: $124,241,201
+
+DEDUCTIONS:
+Compensation of officers: $3,456,789
+Salaries and wages: $34,567,890
+Repairs and maintenance: $1,234,567
+Bad debts: $567,890
+Rents: $2,345,678
+Taxes and licenses: $4,567,890
+Interest: $1,234,567
+Charitable contributions: $456,789
+Depreciation: $5,678,901
+Depletion: $0
+Advertising: $8,901,234
+Pension plans: $2,345,678
+Employee benefits: $3,456,789
+Other deductions: $6,789,012
+Total deductions: $75,603,674
+
+TAXABLE INCOME: $48,637,527
+Income tax: $10,213,881
+Alternative minimum tax: $0
+Add credits: $0
+Total tax: $10,213,881
+
+PAYMENTS:
+Estimated tax payments: $9,567,834
+Tax deposited with Form 7004: $1,234,567
+Credit for federal tax on fuels: $0
+Total payments: $10,802,401
+
+REFUND: $588,520
+
+Prepared by: Johnson & Associates CPA
+Date: March 15, 2026
+Status: Filed - Electronic Confirmation #2026041589237

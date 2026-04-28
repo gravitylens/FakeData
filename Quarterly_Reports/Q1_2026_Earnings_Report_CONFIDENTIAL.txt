@@ -1,0 +1,43 @@
+CONFIDENTIAL - QUARTERLY EARNINGS REPORT Q1 2026
+================================================================
+
+ACME CORPORATION
+Internal Financial Report - Do Not Distribute
+
+Report Date: April 15, 2026
+Report Period: January 1, 2026 - March 31, 2026
+
+EXECUTIVE SUMMARY:
+- Total Revenue: $52,845,670 (+15.8% YoY)
+- Net Income: $9,234,567 (+28.3% YoY)
+- EPS: $4.72 (vs $3.68 prior year)
+- Cash Flow from Operations: $12,567,890
+
+KEY METRICS:
+- Gross Margin: 62.4%
+- Operating Margin: 24.7%
+- Return on Equity: 18.9%
+- Debt-to-Equity Ratio: 0.34
+
+SEGMENT PERFORMANCE:
+Enterprise Software: $34,567,890 (+22.1%)
+Cloud Services: $12,345,678 (+45.6%)
+Professional Services: $5,932,102 (+8.9%)
+
+FORWARD GUIDANCE:
+Q2 2026 Revenue Est: $55-57M
+Full Year 2026 Revenue Est: $220-230M
+Full Year 2026 EPS Est: $18.50-19.25
+
+RISK FACTORS:
+- Potential regulatory changes in EU markets
+- Currency fluctuation impact: ~$2.3M
+- Competitive pricing pressure in enterprise segment
+
+INSIDER INFORMATION - MATERIAL NON-PUBLIC:
+- Pending acquisition of CloudTech Inc. ($87M deal)
+- Expected FDA approval for MedDevice Q3 2026
+- Major enterprise contract with Global Corp ($15M annually)
+
+Contact: CFO Sarah Mitchell, smitchell@acme.com
+Classification: STRICTLY CONFIDENTIAL

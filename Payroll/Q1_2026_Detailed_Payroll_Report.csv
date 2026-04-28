@@ -1,0 +1,41 @@
+Employee_ID,SSN,Full_Name,Department,YTD_Gross,Federal_Tax,State_Tax,FICA,Medicare,401k_Contribution,Health_Insurance,Net_Pay
+EMP001,123-45-6789,Johnson Michael,Executive,202916.67,45656.25,10145.83,12580.83,2942.29,8116.67,1250.00,122225.80
+EMP002,234-56-7890,Williams Sarah,Finance,119583.33,23916.67,5979.17,7414.17,1733.96,4783.33,1250.00,75506.03
+EMP003,345-67-8901,Davis Robert,Engineering,115416.67,22625.00,5770.83,7155.83,1673.54,4616.67,1250.00,72325.17
+EMP004,456-78-9012,Miller Jennifer,Sales,94583.33,17750.00,4729.17,5864.17,1371.46,3783.33,1250.00,59835.17
+EMP005,567-89-0123,Wilson David,Marketing,81250.00,14687.50,4062.50,5037.50,1178.13,3250.00,1250.00,51784.37
+EMP006,678-90-1234,Moore Lisa,Legal,102083.33,19583.33,5104.17,6329.17,1480.21,4083.33,1250.00,64253.12
+EMP007,789-01-2345,Taylor Kevin,Operations,77083.33,13416.67,3854.17,4779.17,1117.71,3083.33,1250.00,49582.28
+EMP008,890-12-3456,Anderson Emma,HR,68750.00,11562.50,3437.50,4262.50,996.88,2750.00,1250.00,44490.62
+EMP009,901-23-4567,Thomas Ryan,Engineering,65000.00,10750.00,3250.00,4030.00,942.50,2600.00,1250.00,42177.50
+EMP010,012-34-5678,Jackson Maya,Finance,60416.67,9583.33,3020.83,3745.83,876.04,2416.67,1250.00,39523.97
+
+PAYROLL SUMMARY - Q1 2026:
+Total Gross Wages: $1,006,083.33
+Total Federal Tax: $189,531.25
+Total State Tax: $48,354.17
+Total FICA: $59,977.17
+Total Medicare: $14,588.04
+Total 401k: $40,243.33
+Total Health Insurance: $12,500.00
+Total Net Pay: $641,258.68
+
+EMPLOYER CONTRIBUTIONS:
+401k Match: $20,121.67
+Health Insurance (Employer): $18,750.00
+FICA (Employer Match): $59,977.17
+Medicare (Employer Match): $14,588.04
+Unemployment Insurance: $6,036.50
+Workers Compensation: $8,048.67
+
+CONFIDENTIAL PAYROLL DATA
+Prepared by: ADP Payroll Services
+Report Date: April 1, 2026
+Next Payroll: April 15, 2026
+
+COMPLIANCE STATUS:
+- All federal and state taxes current
+- Quarterly 941 filed on time
+- State unemployment current
+- No outstanding garnishments
+- I-9 verification current for all employees

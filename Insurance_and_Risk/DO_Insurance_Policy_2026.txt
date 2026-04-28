@@ -1,0 +1,64 @@
+DIRECTORS & OFFICERS LIABILITY INSURANCE POLICY
+==============================================
+
+Policy Number: D&O-2026-ACM-7894561
+Insurance Company: Lloyd's of London Syndicate 2987
+Policy Period: January 1, 2026 - January 1, 2027
+Premium: $2,456,789 (Annual)
+
+COVERAGE LIMITS:
+Primary Layer: $25,000,000
+Excess Layer 1: $25,000,000 (Total: $50,000,000)
+Excess Layer 2: $50,000,000 (Total: $100,000,000)
+
+NAMED INSURED:
+Acme Corporation and Subsidiaries
+All Directors, Officers, and Employees
+Outside Directors
+Company Reimbursement
+
+COVERAGE INCLUDES:
+- Securities Claims
+- Employment Practices Liability  
+- Fiduciary Liability
+- Crime/Fidelity Coverage: $10,000,000
+- Cyber Liability: $15,000,000
+- Regulatory Investigations
+- Crisis Management: $500,000
+
+DEDUCTIBLES:
+Securities Claims: $250,000
+Employment Claims: $100,000  
+Regulatory: $50,000
+Cyber Events: $500,000
+
+KEY EXCLUSIONS:
+- Intentional criminal acts
+- Bodily injury/property damage
+- ERISA fiduciary (separate policy)
+- Pollution claims
+
+RECENT CLAIMS HISTORY:
+2025: Employment discrimination claim - $234,567 (settled)
+2024: SEC investigation costs - $456,789 (covered)
+2023: Shareholder derivative suit - $1,234,567 (pending)
+
+RISK ASSESSMENT FACTORS:
+- Revenue Growth: High (increased exposure)
+- Industry Risk: Technology sector (elevated)
+- Governance Score: Excellent (rate credit applied)
+- Prior Claims: Moderate frequency
+- Financial Strength: Very Strong
+
+BROKER: Marsh & McLennan Companies
+Contact: Patricia Johnson, VP
+Phone: +1-212-555-0199
+Email: patricia.johnson@marsh.com
+
+RENEWAL NOTES:
+- Premium increase: 15% (market hardening)
+- Coverage enhancements negotiated
+- Cyber coverage increased from $10M to $15M
+- New regulatory investigation coverage added
+
+Classification: CONFIDENTIAL BUSINESS INFORMATION

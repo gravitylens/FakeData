@@ -1,0 +1,19 @@
+Date,Description,Amount,Balance,Transaction Type
+2026-03-31,Ending Balance,,"8,945,672.34",
+2026-03-31,Wire Transfer - Supplier Payment,-234567.89,"8,945,672.34",Debit
+2026-03-30,ACH Deposit - Customer Payment,1567890.23,"9,180,240.23",Credit
+2026-03-29,Check #4578 - Legal Fees,-45678.90,"7,612,350.00",Debit
+2026-03-28,International Wire - EU Sales,2345678.90,"7,658,028.90",Credit
+2026-03-27,Payroll Direct Deposit,-567890.12,"5,312,350.00",Debit
+2026-03-26,Credit Card Processing Fee,-12345.67,"5,880,240.12",Debit
+2026-03-25,Customer Payment - Enterprise License,3456789.01,"5,892,585.79",Credit
+2026-03-24,Rent Payment,-78901.23,"2,435,796.78",Debit
+2026-03-23,Insurance Premium,-234567.89,"2,514,698.01",Debit
+2026-03-22,Investment Interest,23456.78,"2,749,265.90",Credit
+2026-03-21,Supplier Payment - Manufacturing,-1234567.89,"2,725,809.12",Debit
+2026-03-20,Customer Refund,-45678.90,"3,960,377.01",Debit
+2026-03-19,Sales Revenue - Q1 Final,4567890.12,"4,006,055.91",Credit
+2026-03-18,Consulting Fees Payment,-123456.78,"(-561,834.21)",Debit
+2026-03-17,Large Customer Payment,5678901.23,"(-438,377.43)",Credit
+2026-03-16,Tax Payment - Federal,-2345678.90,"(-6,117,278.66)",Debit
+2026-03-15,Beginning Balance,,"(-3,771,599.76)",

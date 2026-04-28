@@ -1,0 +1,36 @@
+Customer_ID,Company_Name,Annual_Contract_Value,Payment_Terms,Credit_Rating,Contact_Person,Phone,Revenue_YTD_2026
+CUST001,Global Enterprises LLC,15678000,Net 30,AAA,Jennifer Walsh,+1-555-0123,4234567
+CUST002,TechCorp International,12456000,Net 45,AA+,Michael Chen,+1-555-0234,3567890
+CUST003,Financial Services Group,9876000,Net 15,AAA,Sarah Rodriguez,+1-555-0345,2345678
+CUST004,Manufacturing Solutions,8765000,Net 60,A+,David Thompson,+1-555-0456,1987654
+CUST005,Healthcare Systems Inc,7654000,Net 30,AA,Lisa Anderson,+1-555-0567,1876543
+CUST006,Retail Chain Corporation,6543000,Net 30,A,Robert Johnson,+1-555-0678,1654321
+CUST007,Energy & Utilities Co,5432000,Net 45,AA-,Maria Garcia,+1-555-0789,1432109
+CUST008,Education Networks,4321000,Net 30,A+,James Wilson,+1-555-0890,1098765
+CUST009,Government Contractor,8901000,Net 60,AAA,Amanda Davis,+1-555-0901,2234567
+CUST010,Logistics Partners,3210000,Net 15,A,Christopher Lee,+1-555-0012,876543
+CUST011,Media & Communications,2109000,Net 30,A-,Nicole Martinez,+1-555-0123,543210
+CUST012,Aerospace Industries,11234000,Net 45,AA,Kevin Brown,+1-555-0234,2876543
+CUST013,Pharmaceutical Corp,9876000,Net 30,AAA,Rachel Taylor,+1-555-0345,2654321
+CUST014,Banking Consortium,13456000,Net 15,AAA,Steven Clark,+1-555-0456,3456789
+CUST015,Insurance Alliance,6789000,Net 30,AA+,Michelle White,+1-555-0567,1789012
+
+CONFIDENTIAL CUSTOMER NOTES:
+- Global Enterprises: Negotiating 3-year extension (+$5M annually)
+- TechCorp: At-risk due to budget cuts, retention meeting scheduled
+- Financial Services: Expanding to European operations (+$8M potential)
+- Government Contractor: Security clearance renewal required Q3
+- Banking Consortium: Considering competitor proposal, urgent retention needed
+
+PAYMENT HISTORY ALERTS:
+- Manufacturing Solutions: 45 days past due ($567,890)
+- Retail Chain: Consistently late payments, consider credit review
+- Media & Communications: Payment dispute ongoing ($234,567)
+
+UPSELL OPPORTUNITIES:
+- Healthcare Systems: AI module interest (+$2.3M)
+- Aerospace: Compliance package needed (+$1.8M)
+- Pharmaceutical: Data analytics upgrade (+$3.4M)
+
+Last Updated: April 25, 2026
+Prepared by: Sales Operations Team

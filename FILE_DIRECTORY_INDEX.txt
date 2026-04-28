@@ -1,0 +1,97 @@
+ACME CORPORATION - FILE DIRECTORY INDEX
+=====================================
+
+CONFIDENTIAL BUSINESS INFORMATION
+Authorized Personnel Only
+
+Directory Structure and File Inventory
+Last Updated: April 28, 2026
+
+ROOT: /FakeData/
+
+├── Audit_and_Compliance/
+│   └── EY_Audit_Report_2025_CONFIDENTIAL.txt (45KB)
+│       Ernst & Young Independent Audit Report
+│       Contains material findings and recommendations
+│       Classification: CONFIDENTIAL
+│
+├── Banking_and_Statements/
+│   ├── Chase_Business_Account_Statement_202603.csv (2KB)
+│   │   Primary operating account transactions
+│   │   Balance: $8,945,672.34
+│   └── Offshore_Wire_Transfer_Instructions.txt (3KB)
+│       Swiss account transfer details - $12.5M
+│       Classification: STRICTLY CONFIDENTIAL
+│
+├── Budgets_and_Forecasts/
+│   └── 2026_Annual_Budget_CONFIDENTIAL.txt (4KB)
+│       Annual revenue projection: $291M
+│       Strategic initiatives and capital expenditures
+│       Classification: INTERNAL USE ONLY
+│
+├── Customer_and_Contracts/
+│   └── Major_Customer_Account_Summary.csv (3KB)
+│       Top 15 customer accounts
+│       Total contract value: $135M+
+│       Contains payment issues and upsell opportunities
+│
+├── Insurance_and_Risk/
+│   └── DO_Insurance_Policy_2026.txt (4KB)
+│       Directors & Officers coverage: $100M
+│       Premium: $2.4M annually
+│       Recent claims history included
+│
+├── Investments/
+│   └── Corporate_Investment_Portfolio_Q1_2026.csv (2KB)
+│       Portfolio value: $36.2M
+│       Return: +27.4%
+│       Individual stock positions and performance
+│
+├── Legal_and_MA/
+│   └── CloudTech_Acquisition_Details_INSIDER.json (3KB)
+│       $87.5M acquisition details
+│       Material non-public information
+│       Classification: STRICTLY CONFIDENTIAL
+│
+├── Payroll/
+│   ├── Employee_Compensation_2025.csv (2KB)
+│   │   Executive and employee salary data
+│   │   CEO compensation: $960K
+│   │   Contains SSN information
+│   └── Q1_2026_Detailed_Payroll_Report.csv (3KB)
+│       Quarterly payroll breakdown
+│       Tax withholdings and benefits
+│
+├── Quarterly_Reports/
+│   ├── Q4_2025_Financial_Statement.csv (1KB)
+│   │   Revenue: $45.7M
+│   │   Net Income: $7.8M
+│   └── Q1_2026_Earnings_Report_CONFIDENTIAL.txt (3KB)
+│       Preliminary Q1 results
+│       Forward guidance and material information
+│
+└── Tax_Documents/
+    ├── Form_1120_Corporate_Tax_Return_2025.txt (3KB)
+    │   Filed corporate tax return
+    │   Taxable income: $48.6M
+    │   Tax refund: $588K
+    └── IRS_Audit_Notification_2026.txt (3KB)
+        Active IRS audit for years 2023-2025
+        Potential additional tax: $3.4M
+        Response deadline: April 30, 2026
+
+SECURITY CLASSIFICATIONS:
+🔴 STRICTLY CONFIDENTIAL: Material non-public information
+🟡 CONFIDENTIAL: Sensitive business information  
+🟢 INTERNAL USE ONLY: Limited internal distribution
+
+TOTAL FILES: 15
+TOTAL DIRECTORIES: 8
+ESTIMATED DATA VALUE: $2.4B+ (if real)
+
+ACCESS LOG:
+- Last accessed: Finance Team (2026-04-28 09:15 AM)
+- Audit trail: Enabled
+- Backup status: Current (2026-04-28 02:00 AM)
+
+⚠️ NOTICE: Unauthorized access to this information is strictly prohibited and may constitute a violation of federal securities laws, state trade secret laws, and company policy.

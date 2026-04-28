@@ -1,0 +1,61 @@
+INTERNAL REVENUE SERVICE
+CORPORATE AUDIT NOTIFICATION
+Form 4564 - Information Document Request
+
+Date: March 15, 2026
+Taxpayer: ACME Corporation  
+EIN: 12-3456789
+Tax Years: 2023, 2024, 2025
+Audit Type: Correspondence Audit - Large Corporate
+
+Revenue Agent: Patricia Williams
+ID Number: 54-789123
+Phone: +1-888-555-0147
+Email: patricia.williams@irs.gov
+
+DOCUMENTS REQUESTED:
+
+1. GENERAL LEDGER & FINANCIAL RECORDS:
+   - Complete general ledger for all years
+   - Chart of accounts with descriptions
+   - Monthly trial balances
+   - Bank statements and reconciliations
+   - Fixed asset registers and depreciation schedules
+
+2. TAX WORKPAPERS:
+   - Federal and state tax returns (all years)
+   - Supporting workpapers and calculations
+   - Amended returns and explanations
+   - Tax provision workpapers
+   - Permanent vs. temporary differences analysis
+
+3. SPECIFIC AREAS OF EXAMINATION:
+   - Research & Development Credits claimed: $4,567,890
+   - Section 199A deductions: $2,345,678
+   - International transactions (Transfer Pricing)
+   - Related party agreements and pricing
+   - Stock-based compensation expense
+   - Acquisition accounting for CloudTech deal
+
+4. SUPPORTING DOCUMENTATION:
+   - Board meeting minutes (all tax-related resolutions)
+   - Contracts with related entities
+   - Intellectual property licenses and royalties
+   - Employee stock option plans and exercises
+   - Foreign bank account reports (FBAR)
+
+RESPONSE DEADLINE: April 30, 2026
+ESTIMATED ADDITIONAL TAX: $3,456,789
+POTENTIAL PENALTIES: $876,543
+INTEREST ACCRUED: $234,567
+
+CONTACT INSTRUCTIONS:
+All correspondence should reference:
+Case Number: 2026-789-456-123
+Control Number: LBC-2026-0789456
+
+The taxpayer has the right to representation and may contact the Taxpayer Advocate Service at +1-877-777-4778.
+
+This examination may result in changes to your tax liability. Failure to respond may result in assessment of additional tax, penalties, and interest.
+
+CONFIDENTIAL TAX INFORMATION - DO NOT DISCLOSE

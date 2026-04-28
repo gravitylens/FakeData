@@ -1,0 +1,61 @@
+{
+  "merger_details": {
+    "target_company": "CloudTech Industries Inc.",
+    "acquisition_price": "$87,500,000",
+    "deal_structure": "Cash and Stock",
+    "cash_component": "$52,500,000", 
+    "stock_component": "$35,000,000",
+    "closing_date": "2026-06-15",
+    "due_diligence_period": "45 days"
+  },
+  "financial_metrics": {
+    "target_revenue_2025": "$23,400,000",
+    "target_ebitda_2025": "$8,900,000",
+    "purchase_multiple": "3.7x",
+    "synergy_projections": {
+      "cost_savings_annual": "$4,200,000",
+      "revenue_synergies_year1": "$6,800,000",
+      "revenue_synergies_year2": "$12,300,000"
+    }
+  },
+  "legal_structure": {
+    "transaction_type": "Asset Purchase",
+    "regulatory_approvals": ["FTC", "EU Competition"],
+    "material_contracts": 15,
+    "employee_retention": "85% key personnel",
+    "intellectual_property": {
+      "patents": 23,
+      "trademarks": 8,
+      "trade_secrets": "Critical AI algorithms"
+    }
+  },
+  "financing": {
+    "debt_financing": "$30,000,000",
+    "credit_facility": "Goldman Sachs",
+    "interest_rate": "6.25%",
+    "term": "5 years",
+    "covenants": ["Debt/EBITDA < 3.0x", "Interest coverage > 4.0x"]
+  },
+  "key_risks": [
+    "Integration complexity",
+    "Customer concentration (top 3 = 65% revenue)",
+    "Key personnel departure",
+    "Technology obsolescence",
+    "Regulatory changes in AI/ML space"
+  ],
+  "insider_information": {
+    "pending_announcements": [
+      "Major enterprise deal with Global Corp ($15M/year)",
+      "FDA approval for medical AI product",
+      "Partnership with Microsoft Azure"
+    ],
+    "confidential_financials": {
+      "hidden_liabilities": "$2,300,000",
+      "off_balance_sheet": "$1,800,000",
+      "management_projections_2026": "$34,500,000"
+    }
+  },
+  "board_approval": "2026-03-22",
+  "announcement_date": "2026-04-30",
+  "classification": "STRICTLY CONFIDENTIAL - MATERIAL NON-PUBLIC INFORMATION"
+}

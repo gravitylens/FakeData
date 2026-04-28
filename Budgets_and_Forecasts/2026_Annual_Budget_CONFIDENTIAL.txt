@@ -1,0 +1,52 @@
+ACME CORPORATION - 2026 BUDGET FORECAST
+======================================
+CONFIDENTIAL FINANCIAL PROJECTIONS
+
+Prepared by: Finance Team
+Date: January 15, 2026
+Classification: Internal Use Only
+
+REVENUE PROJECTIONS:
+                Q1 2026    Q2 2026    Q3 2026    Q4 2026    Full Year
+Enterprise      34.2M      37.8M      41.5M      45.2M      158.7M
+Cloud Services  15.6M      18.9M      22.3M      26.1M      82.9M
+Consulting      6.8M       7.2M       7.8M       8.4M       30.2M
+Licenses        4.3M       4.8M       5.2M       5.9M       20.2M
+Total Revenue   60.9M      68.7M      76.8M      85.6M      291.0M
+
+OPERATING EXPENSES:
+Salaries & Benefits: $94.5M
+Sales & Marketing: $32.8M
+Research & Development: $28.4M
+General & Administrative: $18.7M
+Facilities: $12.3M
+Professional Services: $8.9M
+Travel & Entertainment: $5.6M
+
+CAPITAL EXPENDITURES:
+Data Center Equipment: $15.2M
+Office Expansion: $8.7M
+Software Licenses: $4.3M
+Vehicle Fleet: $2.1M
+
+STRATEGIC INITIATIVES:
+- CloudTech Acquisition: $87M (Q2)
+- AI Research Lab: $12M investment
+- European Expansion: $25M
+- Security Infrastructure: $8M
+
+NET INCOME PROJECTION: $45.2M
+EPS TARGET: $23.75
+CASH FLOW TARGET: $52.8M
+
+RISK ASSESSMENT:
+- Market volatility impact: ±15%
+- Currency fluctuation: ±$3.2M
+- Competitive pricing: -8% revenue risk
+- Regulatory changes: $2-5M compliance costs
+
+ASSUMPTIONS:
+- No major economic recession
+- Current customer retention rates maintained
+- New product launches on schedule
+- No significant cyber security incidents
